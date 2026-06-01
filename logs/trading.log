@@ -1,0 +1,6 @@
+2026-06-01 00:00:00 | INFO | trading_bot | Sample log file. Runtime order summaries, request payloads, responses, and errors are written here.
+2026-06-01 00:00:01 | INFO | trading_bot | Order request summary: {'symbol': 'BTCUSDT', 'side': 'BUY', 'orderType': 'MARKET', 'quantity': '0.001', 'price': None, 'mode': 'DRY_RUN', 'baseUrl': 'https://testnet.binancefuture.com'}
+2026-06-01 00:00:01 | INFO | trading_bot | Dry-run response: {'dryRun': True, 'status': 'VALIDATED', 'endpoint': 'POST /fapi/v1/order', 'message': 'Dry run only. No request was sent to Binance.'}
+2026-06-01 21:07:53 | INFO | trading_bot | Order request summary: {'symbol': 'BTCUSDT', 'side': 'BUY', 'orderType': 'MARKET', 'quantity': '0.001', 'price': None, 'mode': 'DRY_RUN', 'baseUrl': 'https://testnet.binancefuture.com'}
+2026-06-01 21:07:53 | INFO | trading_bot | Order request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'recvWindow': 5000}
+2026-06-01 21:07:53 | INFO | trading_bot | Dry-run response: {'dryRun': True, 'status': 'VALIDATED', 'endpoint': 'POST /fapi/v1/order', 'message': 'Dry run only. No request was sent to Binance.', 'payload': {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'recvWindow': 5000}, 'validatedAt': '2026-06-01T15:37:53.600575+00:00'}
